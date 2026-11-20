@@ -55,6 +55,8 @@ Wing Scan is our flagship web-based-scanning component (WebCapture). Demo is ava
 - [Basic WebCapture (with Viewer) With Require JS](https://github.com/AtalaSupport/DemoGallery_Web_BasicWebCapture_withViewer_RequireJS) [C#](https://github.com/AtalaSupport/DemoGallery_Web_BasicWebCapture_withViewer_RequireJS/archive/refs/heads/main.zip) / VB.NET (not currently available)
 
 ### Legacy Controls
+- [Simple Legacy Web App](https://github.com/AtalaSupport/DemoGallery_Web_SimpleLegacyWebApp_CS_x64) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_SimpleLegacyWebApp_CS_x64/archive/refs/heads/main.zip) / VB.NET (not currently available)
+
 **NOTE:** These controls are still supported in 2026.2 but are considered "legacy" they are not receiving any new features and will only receive bug fixes for critical issues. No new development projects should be started with these controls. However, if you're using them in an existing app, we will make a best attempt to support you.
 
 Please consider moving to our modern WebDocumentViewer (with or without WebDocumentThumbnailer).
@@ -62,7 +64,7 @@ Please consider moving to our modern WebDocumentViewer (with or without WebDocum
 You can find a full tutorial in our KnowledgeBase  
 [INFO: WebDocumentViewer Whitepaper - Getting Started With Web Viewing](https://www.atalasoft.com/KB2/KB/50370/INFO-WebDocumentViewer-Whitepaper-Getting-Started-With-Web-Viewing)
 
-- [Simple Legacy Web App](https://github.com/AtalaSupport/DemoGallery_Web_SimpleLegacyWebApp_CS_x64) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_SimpleLegacyWebApp_CS_x64/archive/refs/heads/main.zip) / VB.NET (not currently available)
+
 
 
 ### WARNING ABOUT LEGACY WEB CONTROLS
