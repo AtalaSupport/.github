@@ -32,10 +32,10 @@ A demo showing our flagship WebDocumentViewer (with WebDocumentThumbnailer) with
 - [Simple WDV with WDT](https://github.com/AtalaSupport/DemoGallery_Web_SimpleWDVwithWDT_CS_x64) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_SimpleWDVwithWDT_CS_x64/archive/refs/heads/main.zip) / VB.NET (not currently available)  
 This is a minimal test harness / repro. Please see the link to it in the section on Test Harness / Repro below  
 
-- [WDV .NET 8](https://github.com/AtalaSupport/DemoGallery_Web_WebCaptureDotNet8_CS_x64) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_WebCaptureDotNet8_CS_x64/archive/refs/heads/main.zip) / VB.NET   
+- [WDV .NET 8](https://github.com/AtalaSupport/DemoGallery_Web_WebCaptureDotNet8_CS_x64) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_WebCaptureDotNet8_CS_x64/archive/refs/heads/main.zip) / VB.NET (not currently available)  
 A minimal WDV sample app using .NET 8  
 
-- [WDV .NET 10](https://github.com/AtalaSupport/DemoGallery_Web_WdvDotNet10_CS_x64) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_WdvDotNet10_CS_x64/archive/refs/heads/main.zip) / VB.NET   
+- [WDV .NET 10](https://github.com/AtalaSupport/DemoGallery_Web_WdvDotNet10_CS_x64) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_WdvDotNet10_CS_x64/archive/refs/heads/main.zip) / VB.NET (not currently available)  
 A minimal WDV sample app using .NET 10  
 
 - [Simple WDV Minimal Caching](https://github.com/AtalaSupport/DemoGallery_Web_SimpleWDVMinimalCaching_CS_x64) - [C# x64](https://github.com/AtalaSupport/DemoGallery_Web_SimpleWDVMinimalCaching_CS_x64/archive/refs/heads/main.zip) / VB.NET (not currently available)   
