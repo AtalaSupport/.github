@@ -53,6 +53,9 @@ This is a convenience class library example for loading WDV annotations, not ter
 - [WingScan (Web Scanning) Demo](https://github.com/AtalaSupport/DemoGallery_Web_WingScanDemo_CS_x64) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_WingScanDemo_CS_x64/archive/refs/heads/main.zip) / [VB.NET](https://github.com/AtalaSupport/DemoGallery_Web_WingScanDemo_VB_x64/archive/refs/heads/main.zip)  
 Wing Scan is our flagship web-based-scanning component (WebCapture). Demo is available in both VB.NET and C#.  
 
+- [Basic WebCapture: No Viewer](https://github.com/AtalaSupport/DemoGallery_Web_BasicWebCapture_noViewer_CS_x64) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_BasicWebCapture_noViewer_CS_x64/archive/refs/heads/main.zip) / VB.NET (not currently available)  
+Wing Scan (WebCapture) on its own - no viewer  
+
 - [WebCapture .NET 8](https://github.com/AtalaSupport/DemoGallery_Web_WebCaptureDotNet8_CS_x64) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_WebCaptureDotNet8_CS_x64/archive/refs/heads/main.zip) / VB.NET (not currently available)  
 A .NET 8 version of the WingScan(Web Scanning) Demo above   
 
