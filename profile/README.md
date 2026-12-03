@@ -65,6 +65,9 @@ A .NET 8 version of the WingScan(Web Scanning) Demo above
 - [WebCapture .NET 10](https://github.com/AtalaSupport/DemoGallery_Web_WebCaptureDotNet10_CS_x64) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_WebCaptureDotNet10_CS_x64/archive/refs/heads/main.zip) / VB.NET  (not currently available)  
 A .NET 10 version of the WingScan(Web Scanning) Demo above  
 
+- [WebCapture: Append](https://github.com/AtalaSupport/DemoGallery_Web_WebCaptureAppend) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_WebCaptureAppend/archive/refs/heads/main.zip) / VB.NET (not currently available)  
+The Basic WebCapture from above, but modified so that a new scan can append to the existing document.  
+
   Please also have a look at our [WingScan .NET Framework](https://www.atalasoft.(mailto:sales@atalasoft.com)/KB2/KB/50370/INFO-WebDocumentViewer-Whitepaper-Getting-Started-With-Web-Viewing) or [WingScan .NET 8+](https://www.atalasoft.(mailto:sales@atalasoft.com)/kb2/KB/50410/INFOWDV-and-WebCapture-In-NET-8-Whitepaper-Getting-Started) tutorials.  
 
 ### RequireJS (Modularzed) WebDocumentViewer / WebCapture
