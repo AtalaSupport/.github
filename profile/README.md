@@ -56,6 +56,9 @@ Wing Scan is our flagship web-based-scanning component (WebCapture). Demo is ava
 - [WebCapture .NET 8](https://github.com/AtalaSupport/DemoGallery_Web_WebCaptureDotNet8_CS_x64) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_WebCaptureDotNet8_CS_x64/archive/refs/heads/main.zip) / VB.NET (not currently available)  
 A .NET 8 version of the WingScan(Web Scanning) Demo above   
 
+- [WebCapture .NET 10](https://github.com/AtalaSupport/DemoGallery_Web_WebCaptureDotNet10_CS_x64) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_WebCaptureDotNet10_CS_x64/archive/refs/heads/main.zip) / VB.NET  (not currently available)  
+A .NET 10 version of the WingScan(Web Scanning) Demo above  
+
   Please also have a look at our [WingScan .NET Framework](https://www.atalasoft.(mailto:sales@atalasoft.com)/KB2/KB/50370/INFO-WebDocumentViewer-Whitepaper-Getting-Started-With-Web-Viewing) or [WingScan .NET 8+](https://www.atalasoft.(mailto:sales@atalasoft.com)/kb2/KB/50410/INFOWDV-and-WebCapture-In-NET-8-Whitepaper-Getting-Started) tutorials.  
 
 ### RequireJS (Modularzed) WebDocumentViewer / WebCapture
