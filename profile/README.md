@@ -84,6 +84,12 @@ Samples / Solutions for desktop use for reproducing issues or using as a generic
 - [SimpleAtalaConsole](https://github.com/AtalaSupport/SimpleAtalaConsole/wiki) - [C# x64](https://github.com/AtalaSupport/SimpleAtalaConsole/archive/refs/heads/main.zip) / [VB.NET x64](https://github.com/AtalaSupport/SimpleAtalaConsoleVB/archive/refs/heads/main.zip)  
 This is a Minimal .NET Framework Console App which is useful as a minimal repro / test harness.  
 
+- [Simple Atala .NET 8 Console](https://github.com/AtalaSupport/DemoGallery_Desktop_Net8Console_CS_x64) - [C# x64](https://github.com/AtalaSupport/DemoGallery_Desktop_Net8Console_CS_x64/archive/refs/heads/main.zip) / VB.NET  
+Similar to the AtalaSimpleConsole above, but for 11.5.0.10 using .NET 8 (final version of DotImage that supported .NET 8)
+
+- [Simple Atala .NET 10 Console](https://github.com/AtalaSupport/DemoGallery_Desktop_Net10Console_CS_x64) - [C# x64](https://github.com/AtalaSupport/DemoGallery_Desktop_Net10Console_CS_x64/archive/refs/heads/main.zip) / VB.NET  
+Similar to the AtalaSimpleConsole above, but for the latest 2026.2 using .NET 10
+
 - [Simple WDV with WDT](https://github.com/AtalaSupport/DemoGallery_Web_SimpleWDVwithWDT_CS_x64) - [C#](https://github.com/AtalaSupport/DemoGallery_Web_SimpleWDVwithWDT_CS_x64/archive/refs/heads/main.zip) / VB.NET  
 Minimal teaching example and Test / Repro harness for our modern WebDocumentViewer and WebDocumentThumbnailer.  
 
